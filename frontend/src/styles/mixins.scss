@@ -1,5 +1,4 @@
 @import './variables.scss';
-
 // до 1366px
 @mixin viewport--2xl {
     @media (max-width: #{$viewport--3xl - 1px}) {
